@@ -1,0 +1,260 @@
+/* ===============================
+   📱 MOBILE (0px - 576px)
+================================ */
+@media (max-width: 576px) {
+
+  /* NAVBAR */
+  .navbar-collapse {
+    background: #4a4a4a;
+    padding: 15px;
+  }
+
+  .navbar-nav {
+    text-align: center;
+    gap: 10px;
+  }
+
+  .manage-btn {
+    width: 100%;
+  }
+
+  /* LEFT SECTION */
+  .card-box {
+    padding: 15px;
+  }
+
+  .form-control {
+    height: 42px;
+    font-size: 14px;
+  }
+
+  /* STACK LAYOUT */
+  .row {
+    flex-direction: column;
+  }
+
+  /* RIGHT SECTION */
+  .right-box {
+    margin-top: 20px;
+  }
+
+  /* IMAGES FIX */
+  .map-card img,
+  .top-img img,
+  .bus-card img {
+    height: 160px;
+  }
+
+  /* FEATURES */
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* RATING */
+  .rating-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+
+/* ===============================
+   📲 TABLET (577px - 992px)
+================================ */
+@media (min-width: 577px) and (max-width: 992px) {
+
+  /* NAVBAR */
+  .navbar-collapse {
+    background: #4a4a4a;
+    padding: 15px;
+  }
+
+  .navbar-nav {
+    text-align: center;
+  }
+
+  /* STACK BUT BALANCED */
+  .row {
+    flex-direction: column;
+  }
+
+  /* RIGHT SECTION */
+  .right-box {
+    margin-top: 25px;
+  }
+
+  /* IMAGE SIZE */
+  .map-card img,
+  .top-img img {
+    height: 180px;
+  }
+
+  .bus-card img {
+    height: 170px;
+  }
+
+  /* FEATURES 2 COLUMN */
+  .features-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* CENTER CONTENT */
+  .feature-box {
+    padding: 12px;
+  }
+
+}
+
+@media (max-width: 768px) {
+  .bus-title {
+    font-size: 26px;
+  }
+
+  .bus-hire-box {
+    padding: 40px 20px;
+  }
+
+  .bus-pill {
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+}
+
+/* 4rd */
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  .why-box {
+    padding: 25px;
+    border-radius: 20px;
+  }
+
+  .why-title {
+    font-size: 26px;
+  }
+
+  .trust-card {
+    flex-direction: row;
+    align-items: center;
+    padding: 12px 15px;
+  }
+
+  .feature-item {
+    gap: 10px;
+  }
+
+  .icon-box {
+    width: 38px;
+    height: 38px;
+  }
+
+  .icon-box svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+/* EXTRA SMALL */
+@media (max-width: 480px) {
+
+  .why-title {
+    font-size: 22px;
+  }
+
+  .feature-item {
+    flex-direction: row;
+  }
+
+  .feature-item p {
+    font-size: 13px;
+  }
+}
+
+
+@media (max-width: 768px) {
+
+  .cta-title {
+    font-size: 24px;
+  }
+
+  .cta-box {
+    padding: 40px 20px;
+  }
+
+  .cta-card {
+    padding: 20px;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .section-title {
+    font-size: 22px;
+  }
+
+  .explore-btn {
+    margin-top: 10px;
+  }
+
+  .img-box img {
+    height: 160px;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .testimonial-title {
+    font-size: 24px;
+  }
+
+  .testimonial-card {
+    padding: 20px;
+  }
+
+  .review-text {
+    font-size: 14px;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .bus-img {
+    height: 160px;
+  }
+
+  .bus-title {
+    font-size: 14px;
+  }
+
+  .btn-primary-custom,
+  .btn-outline-custom {
+    font-size: 13px;
+    padding: 7px;
+  }
+
+}
+
+/* footer */
+@media (max-width: 768px) {
+
+  .footer-logo {
+    font-size: 30px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .footer-links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+}

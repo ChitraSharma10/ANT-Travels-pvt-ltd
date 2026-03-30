@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ANT Travels</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="responsive.css">
+<link rel="shortcut icon" href="img-fol/logo.JPG" type="image/x-icon">
+<script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container">
+    <a class="navbar-brand text-white fw-bold" href="#">ANT</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">☰</button>
+
+    <div class="collapse navbar-collapse" id="menu">
+
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Bus Ticket</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Rent Car</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Rent Traveller</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Rent Bus</a></li>
+      </ul>
+
+      <div class="d-flex gap-3 align-items-center">
+        <span class="text-white">EN</span>
+        <button class="manage-btn">Manage Booking ▾</button>
+      </div>
+
+    </div>
+  </div>
+</nav>
+
+
+<!-- MAIN -->
+<section class="main-section">
+<div class="container py-5">
+<div class="row g-4">
+
+<!-- LEFT -->
+<div class="col-lg-7">
+<div class="card-box">
+
+<h6>1 Vehicle Details</h6>
+
+<div class="row g-3">
+
+<div class="col-md-6">
+<select class="form-control">
+<option>Select Destination</option>
+<option>Delhi</option>
+<option>Noida</option>
+</select>
+</div>
+
+<div class="col-md-6">
+<select class="form-control">
+<option>Select Trip Type</option>
+<option>One Way</option>
+<option>Round Trip</option>
+</select>
+</div>
+
+<div class="col-md-6">
+<select class="form-control">
+<option>Select Vehicle Type</option>
+<option>Car</option>
+<option>Bus</option>
+</select>
+</div>
+
+<div class="col-md-6">
+<select class="form-control">
+<option> Transport</option>
+<option>Luxury bus</option>
+<option>Sleeper Bus</option>
+</select>
+</div>
+
+<div class="col-md-6">
+<input type="date" class="form-control">
+</div>
+
+<div class="col-md-6 d-flex gap-2">
+<select class="form-control"><option>10</option></select>
+<select class="form-control"><option>30</option></select>
+<select class="form-control"><option>AM</option></select>
+</div>
+
+<div class="col-12">
+<input type="text" class="form-control" value="Noida Sector 59 Metro">
+</div>
+
+
+<div class="col-12">
+<input type="text" class="form-control" value="Add pickup stop">
+</div>
+
+<div id="stops"></div>
+
+<div class="col-12">
+<button class="add-stop" onclick="addStop()">+ Add Stop</button>
+</div>
+
+</div>
+
+<h6 class="mt-4">2 Customer Information</h6>
+
+<div class="row g-3">
+<div class="col-md-6">
+<input type="text" class="form-control" placeholder="Full Name">
+</div>
+
+<div class="col-md-6">
+<input type="text" class="form-control" placeholder="Phone Number">
+</div>
+
+<div class="col-12">
+<input type="email" class="form-control" placeholder="Email">
+</div>
+
+<div class="col-12">
+<textarea class="form-control" placeholder="Notes"></textarea>
+</div>
+</div>
+
+</div>
+
+<button class="submit-btn mt-3">SEND ENQUIRY →</button>
+
+</div>
+
+
+<!-- RIGHT -->
+<div class="col-lg-5">
+<div class="right-box">
+
+<!-- MAP -->
+<div class="map-card">
+<iframe
+  src="https://www.google.com/maps?q=Jaipur,Rajasthan&output=embed"
+  allowfullscreen=""
+  loading="lazy">
+</iframe>
+</div>
+
+<!-- IMAGE -->
+<div class="top-img">
+<img src="img-fol/antbus.JPG">
+</div>
+
+<!-- BUS -->
+<!-- <div class="bus-card">
+<img src="https://images.unsplash.com/photo-1605733513597-a8f8341084e6">
+</div> -->
+
+<!-- FEATURES -->
+<div class="features-grid">
+
+<div class="feature-box">
+😊
+<h6>5000+</h6>
+<p>HAPPY CUSTOMERS</p>
+</div>
+
+<div class="feature-box">
+🎧
+<h6>24x7</h6>
+<p>GLOBAL SUPPORT</p>
+</div>
+
+<div class="feature-box">
+🏷️
+<h6>Best Price</h6>
+<p>GUARANTEED</p>
+</div>
+
+<div class="feature-box">
+🛡️
+<h6>Verified</h6>
+<p>ELITE DRIVERS</p>
+</div>
+
+</div>
+
+<!-- RATING -->
+<div class="rating-box">
+<div class="avatars">
+
+<img src="https://i.pravatar.cc/30?img=2">
+<img src="https://i.pravatar.cc/30?img=3">
+</div>
+
+<div>
+<strong>4.8 ★★★★★</strong>
+<p>1000+ GOOD REVIEWS</p>
+</div>
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+
+<!-- SERVICES SECTION -->
+<section class="services-section">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <h2 class="services-title">Services We Provide</h2>
+      <p class="services-subtitle">
+        Choose the right bus as per your group size
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-lg-6 col-md-6 col-12">
+        <div class="service-item">
+          <div class="icon-box"><i data-lucide="building"></i></div>
+          <div>
+            <h6>Local & Outstation</h6>
+            <p>Seamless travel across cities or short local transits.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 col-md-6 col-12">
+        <div class="service-item">
+          <div class="icon-box"><i data-lucide="plane"></i></div>
+          <div>
+            <h6>Airport Transfers</h6>
+            <p>Punctual pickups and drop-offs for VIP delegations.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 col-md-6 col-12">
+        <div class="service-item">
+          <div class="icon-box"><i data-lucide="heart"></i></div>
+          <div>
+            <h6>Wedding Transport</h6>
+            <p>Luxury fleet to complement your special day.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 col-md-6 col-12">
+        <div class="service-item">
+          <div class="icon-box"><i data-lucide="briefcase"></i></div>
+          <div>
+            <h6>Corporate Travel</h6>
+            <p>Productivity-focused interiors for teams on the go.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 col-md-6 col-12">
+        <div class="service-item">
+          <div class="icon-box"><i data-lucide="users"></i></div>
+          <div>
+            <h6>Group Tours</h6>
+            <p>Curated sightseeing with knowledgeable crew.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6 col-md-6 col-12">
+        <div class="service-item">
+          <div class="icon-box"><i data-lucide="graduation-cap"></i></div>
+          <div>
+            <h6>School Trips</h6>
+            <p>Safety-first transportation for educational excursions.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- BUS HIRE SECTION -->
+<section class="bus-hire-section">
+  <div class="container">
+
+    <div class="bus-hire-box text-center">
+
+      <h2 class="bus-title">
+        Bus Hire Charges for Outstation Trips
+      </h2>
+
+      <p class="bus-subtitle">
+        Bus rental cost depends on:
+      </p>
+
+      <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+
+        <span class="bus-pill">Distance (Per km rate)</span>
+        <span class="bus-pill">Number of travel days</span>
+        <span class="bus-pill">Type of bus (Volvo / AC / Mini Bus)</span>
+        <span class="bus-pill">Toll, parking & driver allowance</span>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- WHY CHOOSE SECTION -->
+<section class="why-section">
+  <div class="container">
+
+    <div class="why-box">
+
+      <div class="row align-items-center">
+
+        <!-- LEFT -->
+        <div class="col-lg-5">
+
+          <p class="elite-text">— ELITE EXPERIENCE</p>
+
+          <h2 class="why-title">Why Choose ANT Travels ?</h2>
+
+          <!-- TRUST CARD -->
+          <div class="trust-card d-flex align-items-center gap-3 mt-4">
+            <div class="avatars">
+              <img src="https://i.pravatar.cc/40?img=1">
+              <img src="https://i.pravatar.cc/40?img=2">
+            </div>
+
+            <div class="badge-circle">10k+</div>
+
+            <div>
+              <h6>Trusted by 10,000+</h6>
+              <p>Travelers across India</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- RIGHT -->
+        <div class="col-lg-7">
+
+          <div class="row g-4">
+
+            <div class="col-md-6">
+              <div class="feature-item">
+                <div class="icon-box"><i data-lucide="bus"></i></div>
+                <div>
+                  <h6>Elite Fleet</h6>
+                  <p>Volvo & Bharat Benz Luxury Coaches</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="feature-item">
+                <div class="icon-box"><i data-lucide="briefcase"></i></div>
+                <div>
+                  <h6>Professional Chauffeurs</h6>
+                  <p>Trained, courteous & experienced</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="feature-item">
+                <div class="icon-box"><i data-lucide="map-pin"></i></div>
+                <div>
+                  <h6>On Time Pickup</h6>
+                  <p>NCR, Hotels, Airports & Stations</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="feature-item">
+                <div class="icon-box"><i data-lucide="sofa"></i></div>
+                <div>
+                  <h6>Supreme Comfort</h6>
+                  <p>Pushback seats with extra legroom</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="feature-item">
+                <div class="icon-box"><i data-lucide="shield-check"></i></div>
+                <div>
+                  <h6>Hygiene Assured</h6>
+                  <p>Fully sanitized after every ride</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="feature-item">
+                <div class="icon-box"><i data-lucide="users"></i></div>
+                <div>
+                  <h6>Best Value</h6>
+                  <p>Perfect for corporate & group travel</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- CONTACT CTA SECTION -->
+<section class="cta-section">
+  <div class="container">
+
+    <div class="cta-box text-center">
+
+      <!-- TOP BADGE -->
+      <div class="cta-badge">
+        <i data-lucide="clock"></i>
+        24x7 AVAILABLE
+      </div>
+
+      <!-- TITLE -->
+      <h2 class="cta-title">
+        24×7 Bus Booking in Delhi NCR <br>
+        Contact ANT Travels
+      </h2>
+
+      <!-- SUBTITLE -->
+      <p class="cta-subtitle">
+        Need instant booking for bus hire in Delhi NCR? Contact us now for quick response and best pricing.
+      </p>
+
+      <!-- INFO CARDS -->
+      <div class="row g-4 mt-4">
+
+        <div class="col-md-4">
+          <div class="cta-card">
+            <div class="icon-box"><i data-lucide="headphones"></i></div>
+            <p class="small-text">TOLL-FREE SUPPORT</p>
+            <h6>1800-1027-408</h6>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="cta-card">
+            <div class="icon-box"><i data-lucide="message-square"></i></div>
+            <p class="small-text">WHATSAPP BOOKING</p>
+            <h6>9811992209, 9811992203</h6>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="cta-card">
+            <div class="icon-box"><i data-lucide="mail"></i></div>
+            <p class="small-text">EMAIL</p>
+            <h6>booking@anttravels.com</h6>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- BUTTONS -->
+      <div class="d-flex justify-content-center gap-3 mt-5 flex-wrap">
+
+        <button class="btn-primary-custom">
+          BOOK NOW →
+        </button>
+
+        <button class="btn-outline-custom">
+          <i data-lucide="message-circle"></i>
+          CHAT ON WHATSAPP
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- DESTINATION SECTION -->
+<section class="destination-section">
+  <div class="container">
+
+    <!-- HEADER -->
+    <div class="d-flex justify-content-between align-items-center flex-wrap mb-4">
+      <div>
+        <h2 class="section-title">Bus Rental Popular Destination</h2>
+        <p class="section-subtitle">Top destinations frequently chosen for Bus rentals</p>
+      </div>
+
+      <button class="explore-btn">Explore All Routes</button>
+    </div>
+
+    <!-- CARDS -->
+    <div class="row g-4">
+
+      <!-- CARD 1 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="destination-card">
+
+          <div class="img-box">
+            <img src="https://images.unsplash.com/photo-1599661046289-e31897846e41">
+            <span class="badge-popular">Popular</span>
+          </div>
+
+          <div class="card-body">
+            <h6>Delhi to Jaipur Bus Rental</h6>
+            <p class="trip-info">⏱ 5 Night 2 Days</p>
+
+            <div class="divider"></div>
+
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <small>STARTS FROM</small>
+                <h6 class="price">₹25,000</h6>
+              </div>
+              <button class="view-btn">View Buses</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="destination-card">
+          <div class="img-box">
+            <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523">
+          </div>
+
+          <div class="card-body">
+            <h6>Delhi to Agra Bus Rental</h6>
+            <p class="trip-info">⏱ 5 Night 2 Days</p>
+            <div class="divider"></div>
+
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <small>STARTS FROM</small>
+                <h6 class="price">₹25,000</h6>
+              </div>
+              <button class="view-btn">View Buses</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="destination-card">
+          <div class="img-box">
+            <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5">
+          </div>
+
+          <div class="card-body">
+            <h6>Delhi to Chandigarh Bus Rental</h6>
+            <p class="trip-info">⏱ 5 Night 2 Days</p>
+            <div class="divider"></div>
+
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <small>STARTS FROM</small>
+                <h6 class="price">₹25,000</h6>
+              </div>
+              <button class="view-btn">View Buses</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="destination-card">
+          <div class="img-box">
+            <img src="https://images.unsplash.com/photo-1605540436563-5bca919ae766">
+          </div>
+
+          <div class="card-body">
+            <h6>Delhi to Manali Bus Rental</h6>
+            <p class="trip-info">⏱ 5 Night 2 Days</p>
+            <div class="divider"></div>
+
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <small>STARTS FROM</small>
+                <h6 class="price">₹25,000</h6>
+              </div>
+              <button class="view-btn">View Buses</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- TRAVELER STORIES -->
+<section class="testimonial-section">
+  <div class="container">
+
+    <!-- HEADER -->
+    <div class="text-center mb-5">
+      <h2 class="testimonial-title">Traveler Stories</h2>
+      <p class="testimonial-subtitle">
+        Every trip has a story, read them here.
+      </p>
+    </div>
+
+    <!-- CARDS -->
+    <div class="row g-4">
+
+      <!-- CARD -->
+      <div class="col-lg-4 col-md-6">
+        <div class="testimonial-card">
+
+          <!-- STARS -->
+          <div class="stars">★★★★★</div>
+
+          <!-- TEXT -->
+          <p class="review-text">
+            "The easiest booking experience I've ever had. The sleeper bus from Delhi was super clean and arrived on time!"
+          </p>
+
+          <!-- USER -->
+          <div class="user-box d-flex align-items-center gap-3 mt-3">
+            <img src="https://i.pravatar.cc/40?img=5">
+            <div>
+              <h6>Ankit Sharma</h6>
+              <small>Verified on Google</small>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- CARD -->
+      <div class="col-lg-4 col-md-6">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">
+            "The easiest booking experience I've ever had. The sleeper bus from Delhi was super clean and arrived on time!"
+          </p>
+          <div class="user-box d-flex align-items-center gap-3 mt-3">
+            <img src="https://i.pravatar.cc/40?img=6">
+            <div>
+              <h6>Ankit Sharma</h6>
+              <small>Verified on Google</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD -->
+      <div class="col-lg-4 col-md-6">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">
+            "The easiest booking experience I've ever had. The sleeper bus from Delhi was super clean and arrived on time!"
+          </p>
+          <div class="user-box d-flex align-items-center gap-3 mt-3">
+            <img src="https://i.pravatar.cc/40?img=7">
+            <div>
+              <h6>Ankit Sharma</h6>
+              <small>Verified on Google</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<section class="related-section">
+  <div class="container">
+
+    <!-- HEADER -->
+    <div class="text-center mb-5">
+      <h2 class="section-title">Related Bus</h2>
+      <p class="section-subtitle">Similar Options You May Like</p>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- CARD -->
+      <div class="col-lg-3 col-md-6 col-12">
+        <div class="bus-card">
+
+          <img src="img-fol/Capture.JPG" class="bus-img">
+
+          <div class="bus-body">
+
+            <h6 class="bus-title">21 Sleeper (2+1) AC Deluxe Coach</h6>
+
+            <!-- TAGS -->
+            <div class="tags">
+              <span>👤 21 Seats</span>
+              <span>❄ AC</span>
+              <span>🧳 30 Luggage</span>
+              <span>💧 Water Bottle</span>
+            </div>
+
+           <p class="bus-desc">Luxury 22-seater coach perfect for weddings.</p>
+
+            <div class="price-box">
+              <p>Local Price <b>₹9500</b></p>
+              <p>Outstation <b>₹60/km</b></p>
+            </div>
+
+            <div class="d-flex gap-2 mt-3">
+              <button class="btn-outline-custom" onclick="viewBus()">View Buses</button>
+              <button class="btn-primary-custom" onclick="bookNow()">Book Now</button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- COPY SAME CARD -->
+      <div class="col-lg-3 col-md-6 col-12">
+        <div class="bus-card">
+          <img src="img-fol/Capture.JPG" class="bus-img">
+          <div class="bus-body">
+            <h6 class="bus-title">21 Sleeper (2+1) AC Deluxe Coach</h6>
+            <div class="tags">
+              <span>👤 21 Seats</span>
+              <span>❄ AC</span>
+              <span>🧳 30 Luggage</span>
+              <span>💧 Water Bottle</span>
+            </div>
+            <p class="bus-desc">Luxury 22-seater coach perfect for weddings.</p>
+            <div class="price-box">
+              <p>Local Price <b>₹9500</b></p>
+              <p>Outstation <b>₹60/km</b></p>
+            </div>
+            <div class="d-flex gap-2 mt-3">
+              <button class="btn-outline-custom" onclick="viewBus()">View Buses</button>
+              <button class="btn-primary-custom" onclick="bookNow()">Book Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- COPY AGAIN -->
+      <div class="col-lg-3 col-md-6 col-12">
+        <div class="bus-card">
+          <img src="img-fol/Capture.JPG" class="bus-img">
+          <div class="bus-body">
+            <h6 class="bus-title">21 Sleeper (2+1) AC Deluxe Coach</h6>
+            <div class="tags">
+              <span>👤 21 Seats</span>
+              <span>❄ AC</span>
+              <span>🧳 30 Luggage</span>
+              <span>💧 Water Bottle</span>
+            </div>
+            <p class="bus-desc">Luxury 22-seater coach perfect for weddings.</p>
+            <div class="price-box">
+              <p>Local Price <b>₹9500</b></p>
+              <p>Outstation <b>₹60/km</b></p>
+            </div>
+            <div class="d-flex gap-2 mt-3">
+              <button class="btn-outline-custom" onclick="viewBus()">View Buses</button>
+              <button class="btn-primary-custom" onclick="bookNow()">Book Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- COPY AGAIN -->
+      <div class="col-lg-3 col-md-6 col-12">
+        <div class="bus-card">
+          <img src="img-fol/Capture.JPG" class="bus-img">
+          <div class="bus-body">
+            <h6 class="bus-title">21 Sleeper (2+1) AC Deluxe Coach</h6>
+            <div class="tags">
+              <span>👤 21 Seats</span>
+              <span>❄ AC</span>
+              <span>🧳 30 Luggage</span>
+              <span>💧 Water Bottle</span>
+            </div>
+            <p class="bus-desc">Luxury 22-seater coach perfect for weddings.</p>
+            <div class="price-box">
+              <p>Local Price <b>₹9500</b></p>
+              <p>Outstation <b>₹60/km</b></p>
+            </div>
+            <div class="d-flex gap-2 mt-3">
+              <button class="btn-outline-custom" onclick="viewBus()">View Buses</button>
+              <button class="btn-primary-custom" onclick="bookNow()">Book Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- EXPLORE DESTINATION -->
+<section class="explore-section">
+  <div class="container text-center">
+
+    <p class="small-title">QUICK TRAVEL LINKS</p>
+    <h2 class="main-title">Explore Destination</h2>
+
+    <!-- PILLS -->
+    <div class="pill-wrapper d-flex justify-content-center flex-wrap gap-3 mt-4">
+
+      <button class="pill active">Pilgrimage Tours</button>
+      <button class="pill">Hill Station Tours</button>
+      <button class="pill">Rajasthan Tours</button>
+      <button class="pill">Corporate & Event Rentals</button>
+
+    </div>
+
+    <!-- LINKS -->
+    <div class="row text-start mt-5">
+
+      <div class="col-lg-3 col-md-6">
+        <ul>
+          <li>Delhi to Ayodhya Bus Rental</li>
+          <li>Delhi to Varanasi Bus Rental</li>
+          <li>Delhi to Prayagraj Bus Rental</li>
+          <li>Delhi to Ujjain Bus Rental</li>
+          <li>Delhi to Chitrakoot Bus Rental</li>
+          <li>Delhi to Khatu Shyam Bus Rental</li>
+          <li>Delhi to Salasar Balaji Bus Rental</li>
+          <li>Delhi to Vaishno Devi Bus Rental</li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <ul>
+          <li>Delhi to Manali Bus Rental</li>
+          <li>Delhi to Shimla Bus Rental</li>
+          <li>Delhi to Mussoorie Bus Rental</li>
+          <li>Delhi to Nainital Bus Rental</li>
+          <li>Delhi to Ranikhet Bus Rental</li>
+          <li>Delhi to Jim Corbett Bus Rental</li>
+          <li>Delhi to Dehradun Bus Rental</li>
+          <li>Delhi to Srinagar Bus Rental</li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <ul>
+          <li>Delhi to Jaipur Bus Rental</li>
+          <li>Delhi to Jodhpur Bus Rental</li>
+          <li>Delhi to Udaipur Bus Rental</li>
+          <li>Delhi to Jaisalmer Bus Rental</li>
+          <li>Delhi to Bikaner Bus Rental</li>
+          <li>Delhi to Ranikhet Bus Rental</li>
+          <li>Delhi to Jim Corbett Bus Rental</li>
+          <li>Delhi to Orchha Bus Rental</li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <ul>
+          <li>Bus Rental for Corporate Events</li>
+          <li>Wedding Bus Rental Service</li>
+          <li>School / College Trip Bus Hire</li>
+          <li>Airport / Station Transfer</li>
+          <li>Outstation Group Tours Bus Rental</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- BOTTOM IMAGE -->
+  <div class="bottom-art"></div>
+
+</section>
+
+
+<!-- FONT AWESOME -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- FOOTER -->
+<footer class="footer-section">
+  <div class="container">
+
+    <div class="row g-4">
+
+      <!-- LEFT -->
+      <div class="col-lg-3 col-md-6">
+        <div class="footer-logo">ANT</div>
+
+        <p class="footer-desc">
+          We are one of the oldest Transport Service providers based in ANT Travels
+          and have been in the business for now over ten years.
+        </p>
+
+        <!-- SOCIAL ICONS -->
+        <div class="social-icons">
+
+          <a href="#" class="icon instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+
+          <a href="#" class="icon facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+
+          <a href="#" class="icon youtube">
+            <i class="fab fa-youtube"></i>
+          </a>
+
+          <a href="#" class="icon twitter">
+            <i class="fab fa-x-twitter"></i>
+          </a>
+
+        </div>
+      </div>
+
+      <!-- COMPANY -->
+      <div class="col-lg-2 col-md-6">
+        <h6>Company</h6>
+        <ul>
+          <li>About Us</li>
+          <li>Blog</li>
+          <li>Online Payment</li>
+          <li>FeedBack</li>
+          <li>Disclaimer</li>
+          <li>Travel Tips</li>
+          <li>Site Map</li>
+        </ul>
+      </div>
+
+      <!-- SERVICES -->
+      <div class="col-lg-2 col-md-6">
+        <h6>Our Services</h6>
+        <ul>
+          <li>Rent Bus</li>
+          <li>Rent Car</li>
+          <li>Rent Traveller / Mini Van</li>
+          <li>Book Bus Ticket</li>
+          <li>Popular Destination</li>
+        </ul>
+      </div>
+
+      <!-- BOOK CAR -->
+      <div class="col-lg-2 col-md-6">
+        <h6>Book a Car</h6>
+        <ul>
+          <li>Swift Dzire Car Hire</li>
+          <li>Hyundai Aura Car Hire</li>
+          <li>Innova Crysta Car Hire</li>
+          <li>Honda City Car Hire</li>
+          <li>Toyota Fortuner Car Hire</li>
+          <li>Ertica Car Hire</li>
+        </ul>
+      </div>
+
+      <!-- COACH -->
+      <div class="col-lg-3 col-md-6">
+        <h6>Coach Hire</h6>
+        <ul>
+          <li>Mini Bus Hire</li>
+          <li>Bus Hire for Local City Tour</li>
+          <li>Bus Hire for Airport Transfer</li>
+          <li>Bus Hire for Outstation</li>
+          <li>Bus Hire for Wedding</li>
+          <li>Bus Hire for Chardham Yatra</li>
+          <li>Bus Hire for Corporate Event</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+    <div class="footer-bottom d-flex justify-content-between flex-wrap mt-4">
+
+      <p>© 2026 ANT TRAVEL PRIVATE LTD. ALL RIGHTS RESERVED.</p>
+
+      <div class="footer-links">
+        <span>PRIVACY POLICY</span>
+        <span>TERMS & CONDITIONS</span>
+        <span>REFUND POLICY & CANCELLATION</span>
+      </div>
+
+    </div>
+
+  </div>
+</footer>
+
+
+
+
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+
+</body>
+</html>
